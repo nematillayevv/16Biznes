@@ -1,0 +1,174 @@
+.text{
+    font-family: Rubik;
+    font-size: 36px;
+}
+.button1{
+    border-radius: 86px;
+}
+.bg-img{
+    display:flex;
+    justify-content: center;
+}
+.bg-img img{
+    height: 50px;
+    margin-left: -100px;
+}
+.card{
+height: 428px;
+border-radius: 25px;
+
+
+}
+.card img{
+    width: 230px;
+height: 230px;
+}
+.card .p1{
+    font-family: Rubik;
+font-weight: bold;
+font-size: 18px;
+text-align: center;
+}
+.card .p2{
+    font-family: Rubik;
+font-weight: 300;
+font-size: 15px;
+text-align: center;
+width: 310px;
+margin-left: -30px;
+}
+.text2{
+    margin-top: 190px;
+}
+.rubl{
+    height: 250px;
+border-radius: 25px;
+background-color: whitesmoke;
+
+}
+.rubl img{
+margin-left: 30px;
+height: 100px;
+
+}
+.rubl .p1{
+    font-family: Rubik;
+font-weight: 500;
+font-size: 18px;
+font-weight: bold;
+text-align: center;
+}
+.rubl .p2{
+    font-family: Rubik;
+font-weight: 300;
+font-size: 16px;
+text-align: center;
+}
+.text3{
+    font-family: Rubik;
+font-weight: 500;
+font-size: 36px;
+}
+.odam{
+    height: 250px;
+    background-color: whitesmoke;
+border-radius: 25px;
+}
+.odam .p1{
+    font-family: Rubik;
+font-weight: 500;
+font-size: 18px;
+font-weight: bold;
+margin-top: 30px;
+}
+.odam .p2{
+    font-family: Rubik;
+    font-weight: 500;
+    font-size: 13px;
+}
+.odam img{
+    width: 188px;
+height: 188px;
+}
+
+.text4 {
+    font-family: Rubik;
+font-weight: 500;
+font-size: 36px;
+margin-top: 150px;
+}
+.ish-reja{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+.col-4{
+height: 240px;
+}
+.col4-img{
+    width: 200px;
+height: 200px;
+}
+.col4-text .p1{
+    font-family: Rubik;
+font-weight: bold;
+font-size: 14px;
+text-align: center;
+margin-top: 40px;
+
+}
+.col4-text .p2{
+    font-family: Rubik;
+font-weight: 300;
+font-size: 13px;
+ margin-left: 20px;
+}
+
+.bank img{
+    width: 222px;
+height: 188px;
+}
+.bank .p1{
+    font-family: Rubik;
+font-weight: 500;
+font-size: 14px;
+font-weight: bold;
+margin-top: 40px;
+}
+.bank .p2{
+    font-family: Rubik;
+font-weight: 300;
+font-size: 13px;
+}
+.divan img{
+    width: 470px;
+height: 470px;
+}
+.divan .p1{
+    font-family: Rubik;
+font-weight: 500;
+font-size: 30px;
+margin-top: 100px;
+}
+.divan .p2{
+    font-family: Rubik;
+font-weight: 300;
+font-size: 15px;
+}
+.divan button{
+    background-color: #0084FF;
+    width: 250px;
+height: 81px;
+border-radius: 81px;
+}
+.col-6{
+    display: flex;
+    /* justify-content: center; */
+    gap: 130px;
+    margin-left: 130px;
+    align-items: center;
+
+}
+.bg-img-img{
+    width: 100px;
+}
